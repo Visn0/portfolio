@@ -1,0 +1,50 @@
+# Anton Chernysh
+
+> Site Reliability Engineer based in Zurich, Switzerland (DFINITY). Five+ years taking products from prototype to production infrastructure in Go, Python, Rust, and Kubernetes, with side work in computational biology and applied machine learning.
+
+- Canonical website: https://antonchernysh.com/
+- Full name: Anton Chernysh (Anton Chernysh Kornishuk)
+- Email: antonchernyshk@gmail.com
+- GitHub: https://github.com/Visn0
+- LinkedIn: https://www.linkedin.com/in/anton-chernysh/
+- Location: Zurich, Switzerland
+
+## Live Applications
+
+- [Protein with Rust](https://proteinwithrust.antonchernysh.com/): Client-side protein sequence and 3D structure analysis built in Rust compiled to WebAssembly with live UniProt, Ensembl, PDB, and BLAST lookups.
+- [Protein Design Workbench](https://proteindesignhackathon.antonchernysh.com/): Interactive workspace for the Anthropic × Adaptyv 2026 protein design competition featuring five targets, campaign histories, lineages, and Mol* 3D structures on Cloudflare Workers and D1.
+- [Research Agent](https://research.antonchernysh.com/): A workspace for scientific research and visualization with a swarm of agents (free beta).
+
+## Experience
+
+- **DFINITY** — Site Reliability Engineer (Jan 2026 – Present, Zurich, CH): Scaling caffeine.ai with Pulumi, Kubernetes, SLOs, error budgets (−30% MTTD), autonomous SRE agents, internal AI workflows (−60% support tickets), and ephemeral environments for parallel feature testing.
+- **Taurus SA** — Site Reliability Engineer (Jan 2025 – Dec 2025, Zurich, CH): Infrastructure as Code (IaC) with Terraform, Kubernetes, and Helmfile on Linux; automated releases, load testing, Datadog/Prometheus observability, and 24/7 on-call for financial systems.
+- **WebBeds** — Site Reliability Engineer (Mar 2023 – Dec 2024, Palma, ES): Refactored core PHP services to Go handling 6 billion requests/day at 4× throughput; AI pre-caching, AWS/Amazon EKS scaling with Terraform and GitHub Actions, capacity planning, and MFA security hardening.
+- **NAX Solutions** — AI Engineer (Sep 2021 – Jan 2023, Alicante, ES): Deep-learning crop prediction models achieving 91% production accuracy.
+- **FacePhi** — AI Engineer Intern (Jan 2020 – Mar 2020, Alicante, ES): Computer vision techniques for facial-recognition systems.
+
+## Competitions & Honors
+
+- **Stanford Ribonanza RNA Folding (Kaggle, 2023)**: Silver medal, 15th of 755 teams.
+- **Cajamar UniversityHack (2021)**: Datathon finalist.
+- **Global Management Challenge (2020)**: First prize.
+- **University of Alicante Programming Olympiad (2017)**: 4th place.
+- **Desafío Robot (2016 – 2017)**: First place both years.
+- **Mathematics Olympiad (2014 & 2016)**: First place.
+
+## Education
+
+- **M.Sc. in Bioinformatics and Biostatistics** — Universitat Oberta de Catalunya (Open University of Catalonia, UOC), Sep 2026 – Jan 2028.
+- **M.Sc. in Computational Engineering and Mathematics** — Universitat Oberta de Catalunya (Open University of Catalonia, UOC), Sep 2021 – Jun 2023.
+- **B.Sc. in Computer Engineering** — University of Alicante (High Academic Achievement group), Sep 2017 – Jun 2021.
+
+## Core Skills
+
+- **Languages**: Go, Python, Rust, C++, TypeScript, SQL, WebAssembly, HTML/CSS
+- **Cloud & Infrastructure**: AWS, Amazon EKS, GCP, Kubernetes, Helm, Helmfile, CDK8s, Terraform, Pulumi
+- **Systems & Reliability**: Linux, TCP/IP, GitHub Actions, CI/CD, Datadog, Prometheus, Grafana, SLO design
+- **AI & Machine Learning**: PyTorch, Transformers, Deep Learning, Computer Vision, AI Agents, LLM Workflows
+
+## Spoken Languages
+
+- Ukrainian (Native), Spanish (Native), English (Proficient), German (Beginner)

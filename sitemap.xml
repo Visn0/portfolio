@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://antonchernysh.com/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://antonchernysh.com/assets/img/anton.jpg</image:loc>
+      <image:title>Anton Chernysh — Site Reliability Engineer in Zurich</image:title>
+      <image:caption>Portrait of Anton Chernysh, Site Reliability Engineer based in Zurich, Switzerland.</image:caption>
+    </image:image>
+  </url>
+</urlset>
